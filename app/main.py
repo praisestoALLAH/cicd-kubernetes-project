@@ -53,6 +53,7 @@ def create_app(api_key=None):
         """Landing page. GREETING and APP_ENV prove the ConfigMap is wired in."""
         return jsonify(
             name="Campus Pulse",
+            author="Justice Raphoto Mosoeu",
             message=os.getenv("GREETING", "Hello from Campus Pulse"),
             environment=os.getenv("APP_ENV", "local"),
         )
